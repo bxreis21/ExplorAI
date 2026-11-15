@@ -1,0 +1,10 @@
+{
+  "customer_id": "c-003",
+  "profile": {"name": "Carla", "address": {"city": "Sao Paulo", "country": "Brazil"}},
+  "orders": [{"order_id": "o-300", "status": "shipped", "items": [
+    {"sku": "pen-2", "quantity": 3, "attributes": {"color": "black", "tags": ["paper", "office"]}},
+    {"sku": "bag-4", "quantity": 1, "attributes": {"color": "red", "tags": []}}
+  ]}],
+  "channels": ["sms", "push"],
+  "metadata": {"newsletter": true, "language": "pt-BR"}
+}

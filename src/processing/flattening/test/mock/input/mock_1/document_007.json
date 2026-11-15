@@ -1,0 +1,10 @@
+{
+  "customer_id": "c-007",
+  "profile": {"name": "Gabriela", "address": {"city": "Manaus", "country": "Brazil"}},
+  "orders": [{"order_id": "o-700", "status": "paid", "items": [
+    {"sku": "book-1", "quantity": 2, "attributes": {"color": "blue", "tags": ["education"]}},
+    {"sku": "bag-4", "quantity": 1, "attributes": {"color": "red", "tags": ["travel"]}}
+  ]}],
+  "channels": ["email", "sms", "push"],
+  "metadata": {"newsletter": true, "language": "pt-BR"}
+}

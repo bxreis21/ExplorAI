@@ -1,0 +1,15 @@
+{
+  "customer_id": "c-005",
+  "profile": {"name": "Elisa", "address": {"city": "Recife", "country": "Brazil"}},
+  "orders": [
+    {"order_id": "o-500", "status": "paid", "items": [
+      {"sku": "map-5", "quantity": 2, "attributes": {"color": "yellow", "tags": ["school"]}}
+    ]},
+    {"order_id": "o-501", "status": "paid", "items": [
+      {"sku": "book-1", "quantity": 4, "attributes": {"color": "blue", "tags": ["education"]}},
+      {"sku": "pen-2", "quantity": 2, "attributes": {"color": "black", "tags": ["paper"]}}
+    ]}
+  ],
+  "channels": ["email"],
+  "metadata": {"newsletter": true, "language": "pt-BR"}
+}

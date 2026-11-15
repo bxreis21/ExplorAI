@@ -1,0 +1,7 @@
+{
+  "customer_id": "c-008",
+  "profile": {"name": "Helena", "address": {"city": "Belem", "country": "Brazil"}},
+  "orders": [],
+  "channels": ["email"],
+  "metadata": {"newsletter": true, "language": null}
+}

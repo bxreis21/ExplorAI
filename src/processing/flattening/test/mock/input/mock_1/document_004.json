@@ -1,0 +1,7 @@
+{
+  "customer_id": "c-004",
+  "profile": {"name": "Daniel", "address": {"city": "Curitiba", "country": "Brazil"}},
+  "orders": [{"order_id": "o-400", "status": "cancelled", "items": []}],
+  "channels": ["email", "push"],
+  "metadata": {"newsletter": false, "language": null}
+}

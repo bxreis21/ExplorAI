@@ -1,0 +1,9 @@
+{
+  "customer_id": "c-006",
+  "profile": {"name": "Fabio", "address": {"city": "Salvador", "country": "Brazil"}},
+  "orders": [{"order_id": "o-600", "status": "pending", "items": [
+    {"sku": "phone-6", "quantity": 1, "attributes": {"color": "gray", "tags": ["electronics"]}}
+  ]}],
+  "channels": ["push"],
+  "metadata": {"newsletter": false, "language": "pt-BR"}
+}

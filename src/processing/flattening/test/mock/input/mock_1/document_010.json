@@ -1,0 +1,10 @@
+{
+  "customer_id": "c-010",
+  "profile": {"name": "Julia", "address": {"city": "Porto Alegre", "country": "Brazil"}},
+  "orders": [{"order_id": "o-1000", "status": "paid", "items": [
+    {"sku": "desk-7", "quantity": 1, "attributes": {"color": "white", "tags": ["office"]}},
+    {"sku": "lamp-8", "quantity": 2, "attributes": {"color": "orange", "tags": ["office", "home"]}}
+  ]}],
+  "channels": ["email", "push"],
+  "metadata": {"newsletter": true, "language": "pt-BR"}
+}

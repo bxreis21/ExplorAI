@@ -1,0 +1,15 @@
+{
+  "customer_id": "c-001",
+  "profile": {"name": "Ana", "address": {"city": "Rio de Janeiro", "country": "Brazil"}},
+  "orders": [
+    {"order_id": "o-100", "status": "paid", "items": [
+      {"sku": "book-1", "quantity": 2, "attributes": {"color": "blue", "tags": ["education", "paper"]}},
+      {"sku": "pen-2", "quantity": 5, "attributes": {"color": "black", "tags": ["paper"]}}
+    ]},
+    {"order_id": "o-101", "status": "pending", "items": [
+      {"sku": "notebook-3", "quantity": 1, "attributes": {"color": "green", "tags": ["paper"]}}
+    ]}
+  ],
+  "channels": ["email", "sms"],
+  "metadata": {"newsletter": true, "language": null}
+}

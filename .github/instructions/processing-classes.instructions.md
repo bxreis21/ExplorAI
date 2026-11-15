@@ -29,6 +29,8 @@ Use object-oriented design for processing code. A processing class represents on
 - Prefer methods that process a single item when the workflow iterates over items.
 - Add type annotations to every method's parameters and return value.
 - Give every method a concise, one-sentence docstring.
+- Keep methods ordered according to their execution flow when practical. Place a
+  method before the method that calls it, and keep the `result` property last.
 
 ### 2.2 Keep Iteration Central
 

@@ -1,0 +1,89 @@
+{
+  "customer_id": "c-003",
+  "profile": {
+    "name": "Carla",
+    "address": {
+      "city": "Sao Paulo",
+      "country": "Brazil"
+    }
+  },
+  "orders": [
+    {
+      "order_id": "o-300",
+      "status": "shipped",
+      "items": [
+        {
+          "sku": "pen-2",
+          "quantity": 3,
+          "attributes": {
+            "color": "black",
+            "tags": [
+              "paper",
+              "office"
+            ]
+          }
+        },
+        {
+          "sku": "bag-4",
+          "quantity": 1,
+          "attributes": {
+            "color": "red",
+            "tags": []
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    "sms",
+    "push"
+  ],
+  "metadata": {
+    "newsletter": true,
+    "language": "pt-BR"
+  },
+  "historic": {
+    "timeline": {
+      "events": [
+        {
+          "type": "created",
+          "timestamp": "2022-05-10T09:30:00Z",
+          "details": {
+            "source": "legacy",
+            "verified": true
+          }
+        },
+        {
+          "type": "archived",
+          "timestamp": null,
+          "details": "manual review"
+        }
+      ]
+    }
+  },
+  "activity": [
+    {
+      "timeline": {
+        "events": [
+          "login",
+          "export"
+        ]
+      },
+      "device": "mobile"
+    },
+    {
+      "timeline": {
+        "events": [
+          {
+            "type": "purchase",
+            "year": "2025"
+          }
+        ]
+      },
+      "device": {
+        "name": "desktop",
+        "trusted": false
+      }
+    }
+  ]
+}

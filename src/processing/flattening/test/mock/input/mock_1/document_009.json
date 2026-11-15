@@ -1,0 +1,9 @@
+{
+  "customer_id": "c-009",
+  "profile": {"name": "Igor", "address": {"city": "Goiania", "country": "Brazil"}},
+  "orders": [{"order_id": "o-900", "status": "shipped", "items": [
+    {"sku": "notebook-3", "quantity": 6, "attributes": {"color": "green", "tags": ["paper", "school"]}}
+  ]}],
+  "channels": ["sms"],
+  "metadata": {"newsletter": false, "language": "pt-BR"}
+}
