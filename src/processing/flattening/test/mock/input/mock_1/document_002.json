@@ -1,9 +1,0 @@
-{
-  "customer_id": "c-002",
-  "profile": {"name": "Bruno", "address": {"city": "Niteroi", "country": "Brazil"}},
-  "orders": [{"order_id": "o-200", "status": "paid", "items": [
-    {"sku": "book-1", "quantity": 1, "attributes": {"color": "blue", "tags": ["education"]}}
-  ]}],
-  "channels": ["email"],
-  "metadata": {"newsletter": false, "language": "pt-BR"}
-}

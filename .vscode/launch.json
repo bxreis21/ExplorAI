@@ -2,22 +2,12 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Debug flattening",
+      "name": "Debug profiling with Spark",
       "type": "debugpy",
       "request": "launch",
-      "program": "${workspaceFolder}\\src\\processing\\flattening\\test\\debug\\run_flattening.py",
-      "python": "${workspaceFolder}\\src\\processing\\flattening\\.venv\\Scripts\\python.exe",
-      "cwd": "${workspaceFolder}\\src\\processing\\flattening",
-      "console": "integratedTerminal",
-      "justMyCode": true
-    },
-    {
-      "name": "Debug flattening with Spark",
-      "type": "debugpy",
-      "request": "launch",
-      "program": "${workspaceFolder}\\src\\processing\\flattening\\test_spark\\debug\\run_flattening.py",
-      "python": "${workspaceFolder}\\src\\processing\\flattening\\.venv\\Scripts\\python.exe",
-      "cwd": "${workspaceFolder}\\src\\processing\\flattening",
+      "program": "${workspaceFolder}\\src\\processing\\profiling\\test\\debug\\run_profiling.py",
+      "python": "${workspaceFolder}\\src\\processing\\profiling\\.venv\\Scripts\\python.exe",
+      "cwd": "${workspaceFolder}\\src\\processing\\profiling",
       "console": "integratedTerminal",
       "justMyCode": true
     }
